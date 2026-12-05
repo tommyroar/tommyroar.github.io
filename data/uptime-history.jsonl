@@ -1,8 +1,3 @@
-{"ts":"2026-11-05T16:42:42.210Z","project":"judkinsparkforpeople","up":0,"status_code":0,"latency_ms":59}
-{"ts":"2026-11-05T16:42:42.210Z","project":"judkinsparkforpeople-staging","up":0,"status_code":0,"latency_ms":67}
-{"ts":"2026-11-05T16:42:42.210Z","project":"tommyroar-portfolio","up":1,"status_code":200,"latency_ms":468}
-{"ts":"2026-11-05T16:42:42.210Z","project":"transit-tracker-web","up":1,"status_code":200,"latency_ms":428}
-{"ts":"2026-11-05T16:42:42.210Z","project":"transit-tracker-docs","up":1,"status_code":200,"latency_ms":369}
 {"ts":"2026-11-06T11:24:42.893Z","project":"judkinsparkforpeople","up":0,"status_code":0,"latency_ms":60}
 {"ts":"2026-11-06T11:24:42.893Z","project":"judkinsparkforpeople-staging","up":0,"status_code":0,"latency_ms":33}
 {"ts":"2026-11-06T11:24:42.893Z","project":"tommyroar-portfolio","up":1,"status_code":200,"latency_ms":328}
@@ -443,3 +438,8 @@
 {"ts":"2026-12-05T08:56:05.024Z","project":"tommyroar-portfolio","up":1,"status_code":200,"latency_ms":337}
 {"ts":"2026-12-05T08:56:05.024Z","project":"transit-tracker-web","up":1,"status_code":200,"latency_ms":487}
 {"ts":"2026-12-05T08:56:05.024Z","project":"transit-tracker-docs","up":1,"status_code":200,"latency_ms":381}
+{"ts":"2026-12-05T17:53:41.719Z","project":"judkinsparkforpeople","up":0,"status_code":0,"latency_ms":62}
+{"ts":"2026-12-05T17:53:41.719Z","project":"judkinsparkforpeople-staging","up":0,"status_code":0,"latency_ms":218}
+{"ts":"2026-12-05T17:53:41.719Z","project":"tommyroar-portfolio","up":1,"status_code":200,"latency_ms":334}
+{"ts":"2026-12-05T17:53:41.719Z","project":"transit-tracker-web","up":1,"status_code":200,"latency_ms":555}
+{"ts":"2026-12-05T17:53:41.719Z","project":"transit-tracker-docs","up":1,"status_code":200,"latency_ms":398}
