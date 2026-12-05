@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:53:41.719Z",
+  "generated_at": "2026-12-05T23:57:42.189Z",
   "projects": [
     {
       "project": "judkinsparkforpeople",
@@ -7,16 +7,16 @@
       "network": "public",
       "current_up": 0,
       "current_status": 0,
-      "current_latency_ms": 62,
+      "current_latency_ms": 75,
       "current_error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://judkinsparkforpeople.org/",
       "uptime_24h": 0,
       "uptime_7d": 0,
       "uptime_30d": 0,
       "incidents_7d": [
         {
-          "started_at": "2026-11-28T19:53:28.060Z",
+          "started_at": "2026-11-29T01:10:56.873Z",
           "ended_at": null,
-          "duration_min": 9960
+          "duration_min": 10007
         }
       ]
     },
@@ -26,16 +26,16 @@
       "network": "public",
       "current_up": 0,
       "current_status": 0,
-      "current_latency_ms": 218,
+      "current_latency_ms": 211,
       "current_error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://judkinsparkforpeople.org/staging/",
       "uptime_24h": 0,
       "uptime_7d": 0,
       "uptime_30d": 0,
       "incidents_7d": [
         {
-          "started_at": "2026-11-28T19:53:28.060Z",
+          "started_at": "2026-11-29T01:10:56.873Z",
           "ended_at": null,
-          "duration_min": 9960
+          "duration_min": 10007
         }
       ]
     },
@@ -45,7 +45,7 @@
       "network": "public",
       "current_up": 1,
       "current_status": 200,
-      "current_latency_ms": 334,
+      "current_latency_ms": 606,
       "current_error": null,
       "uptime_24h": 100,
       "uptime_7d": 100,
@@ -58,7 +58,7 @@
       "network": "public",
       "current_up": 1,
       "current_status": 200,
-      "current_latency_ms": 555,
+      "current_latency_ms": 609,
       "current_error": null,
       "uptime_24h": 100,
       "uptime_7d": 100,
@@ -71,7 +71,7 @@
       "network": "public",
       "current_up": 1,
       "current_status": 200,
-      "current_latency_ms": 398,
+      "current_latency_ms": 501,
       "current_error": null,
       "uptime_24h": 100,
       "uptime_7d": 100,
@@ -82,15 +82,15 @@
   "incidents_7d": [
     {
       "project": "judkinsparkforpeople",
-      "started_at": "2026-11-28T19:53:28.060Z",
+      "started_at": "2026-11-29T01:10:56.873Z",
       "ended_at": null,
-      "duration_min": 9960
+      "duration_min": 10007
     },
     {
       "project": "judkinsparkforpeople-staging",
-      "started_at": "2026-11-28T19:53:28.060Z",
+      "started_at": "2026-11-29T01:10:56.873Z",
       "ended_at": null,
-      "duration_min": 9960
+      "duration_min": 10007
     }
   ]
 }
