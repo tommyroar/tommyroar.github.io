@@ -388,3 +388,8 @@
 {"ts":"2026-12-23T16:31:52.240Z","project":"tommyroar-portfolio","up":1,"status_code":200,"latency_ms":593}
 {"ts":"2026-12-23T16:31:52.240Z","project":"transit-tracker-web","up":1,"status_code":200,"latency_ms":732}
 {"ts":"2026-12-23T16:31:52.240Z","project":"transit-tracker-docs","up":1,"status_code":200,"latency_ms":698}
+{"ts":"2026-12-23T21:29:44.138Z","project":"judkinsparkforpeople","up":0,"status_code":0,"latency_ms":143}
+{"ts":"2026-12-23T21:29:44.138Z","project":"judkinsparkforpeople-staging","up":0,"status_code":0,"latency_ms":162}
+{"ts":"2026-12-23T21:29:44.138Z","project":"tommyroar-portfolio","up":1,"status_code":200,"latency_ms":600}
+{"ts":"2026-12-23T21:29:44.138Z","project":"transit-tracker-web","up":1,"status_code":200,"latency_ms":805}
+{"ts":"2026-12-23T21:29:44.138Z","project":"transit-tracker-docs","up":1,"status_code":200,"latency_ms":450}
